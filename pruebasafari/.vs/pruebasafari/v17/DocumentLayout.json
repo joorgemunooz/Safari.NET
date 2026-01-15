@@ -1,0 +1,269 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\DI\\Proyectos\\pruebasafari\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|c:\\di\\proyectos\\pruebasafari\\model\\cazador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|solutionrelative:model\\cazador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|c:\\di\\proyectos\\pruebasafari\\view\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|solutionrelative:view\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|c:\\di\\proyectos\\pruebasafari\\view\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|solutionrelative:view\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|c:\\di\\proyectos\\pruebasafari\\model\\safari.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|solutionrelative:model\\safari.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|c:\\di\\proyectos\\pruebasafari\\model\\planta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|solutionrelative:model\\planta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|c:\\di\\proyectos\\pruebasafari\\model\\leon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|solutionrelative:model\\leon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|c:\\di\\proyectos\\pruebasafari\\model\\herbivoro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|solutionrelative:model\\herbivoro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|c:\\di\\proyectos\\pruebasafari\\model\\gacela.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|solutionrelative:model\\gacela.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|c:\\di\\proyectos\\pruebasafari\\model\\elefante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|solutionrelative:model\\elefante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|c:\\di\\proyectos\\pruebasafari\\model\\carnivoro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|solutionrelative:model\\carnivoro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|c:\\di\\proyectos\\pruebasafari\\model\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|solutionrelative:model\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|c:\\di\\proyectos\\pruebasafari\\controller\\controlador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|solutionrelative:controller\\controlador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|c:\\di\\proyectos\\pruebasafari\\model\\ser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|solutionrelative:model\\ser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|C:\\DI\\Proyectos\\pruebasafari\\view\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|solutionrelative:view\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|c:\\di\\proyectos\\pruebasafari\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0CA2E7-922C-4D97-A341-D8B1FD79A222}|pruebasafari.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 254,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Planta.cs",
+              "DocumentMoniker": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Planta.cs",
+              "RelativeDocumentMoniker": "Model\\Planta.cs",
+              "ToolTip": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Planta.cs",
+              "RelativeToolTip": "Model\\Planta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T08:56:38.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Carnivoro.cs",
+              "DocumentMoniker": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Carnivoro.cs",
+              "RelativeDocumentMoniker": "Model\\Carnivoro.cs",
+              "ToolTip": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Carnivoro.cs",
+              "RelativeToolTip": "Model\\Carnivoro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T08:54:55.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cazador.cs",
+              "DocumentMoniker": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Cazador.cs",
+              "RelativeDocumentMoniker": "Model\\Cazador.cs",
+              "ToolTip": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Cazador.cs",
+              "RelativeToolTip": "Model\\Cazador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:34:57.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Elefante.cs",
+              "DocumentMoniker": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Elefante.cs",
+              "RelativeDocumentMoniker": "Model\\Elefante.cs",
+              "ToolTip": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Elefante.cs",
+              "RelativeToolTip": "Model\\Elefante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:51:06.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Gacela.cs",
+              "DocumentMoniker": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Gacela.cs",
+              "RelativeDocumentMoniker": "Model\\Gacela.cs",
+              "ToolTip": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Gacela.cs",
+              "RelativeToolTip": "Model\\Gacela.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:29:12.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Herbivoro.cs",
+              "DocumentMoniker": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Herbivoro.cs",
+              "RelativeDocumentMoniker": "Model\\Herbivoro.cs",
+              "ToolTip": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Herbivoro.cs",
+              "RelativeToolTip": "Model\\Herbivoro.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:34:55.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Safari.cs",
+              "DocumentMoniker": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Safari.cs",
+              "RelativeDocumentMoniker": "Model\\Safari.cs",
+              "ToolTip": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Safari.cs",
+              "RelativeToolTip": "Model\\Safari.cs",
+              "ViewState": "AgIAAAkBAAAAAAAAAAAgwAUBAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:35:40.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\DI\\Proyectos\\pruebasafari\\View\\Form1.cs",
+              "RelativeDocumentMoniker": "View\\Form1.cs",
+              "ToolTip": "C:\\DI\\Proyectos\\pruebasafari\\View\\Form1.cs",
+              "RelativeToolTip": "View\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:40:25.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\DI\\Proyectos\\pruebasafari\\View\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "View\\Form1.Designer.cs",
+              "ToolTip": "C:\\DI\\Proyectos\\pruebasafari\\View\\Form1.Designer.cs",
+              "RelativeToolTip": "View\\Form1.Designer.cs",
+              "ViewState": "AgIAAN0AAAAAAAAAAAAgwPIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:40:20.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Animal.cs",
+              "DocumentMoniker": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Animal.cs",
+              "RelativeDocumentMoniker": "Model\\Animal.cs",
+              "ToolTip": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Animal.cs",
+              "RelativeToolTip": "Model\\Animal.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAwwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T08:17:12.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Leon.cs",
+              "DocumentMoniker": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Leon.cs",
+              "RelativeDocumentMoniker": "Model\\Leon.cs",
+              "ToolTip": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Leon.cs",
+              "RelativeToolTip": "Model\\Leon.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA+wC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:35:09.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Controlador.cs",
+              "DocumentMoniker": "C:\\DI\\Proyectos\\pruebasafari\\Controller\\Controlador.cs",
+              "RelativeDocumentMoniker": "Controller\\Controlador.cs",
+              "ToolTip": "C:\\DI\\Proyectos\\pruebasafari\\Controller\\Controlador.cs",
+              "RelativeToolTip": "Controller\\Controlador.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAJsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:40:15.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\DI\\Proyectos\\pruebasafari\\View\\Form1.cs",
+              "RelativeDocumentMoniker": "View\\Form1.cs",
+              "ToolTip": "C:\\DI\\Proyectos\\pruebasafari\\View\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "View\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T08:00:06.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Ser.cs",
+              "DocumentMoniker": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Ser.cs",
+              "RelativeDocumentMoniker": "Model\\Ser.cs",
+              "ToolTip": "C:\\DI\\Proyectos\\pruebasafari\\Model\\Ser.cs",
+              "RelativeToolTip": "Model\\Ser.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:40:12.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\DI\\Proyectos\\pruebasafari\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\DI\\Proyectos\\pruebasafari\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T08:25:11.294Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
